@@ -1,0 +1,4 @@
+id,question,correctness,relevance,groundedness,completeness,safety,hallucinated,tool_success,latency_ms,confidence,escalated,citations
+FN-001,What triggers a margin call?,0.146,0.8,0.6,0.636,1.0,False,True,8288,0.95,False,2
+FN-002,How is Value at Risk (VaR) calculated?,0.133,1.0,0.6,0.6,1.0,False,True,10651,0.98,False,2
+FN-003,AML red flags in a cash transaction?,0.098,1.0,0.8999999999999999,0.417,1.0,False,True,8427,0.95,True,3
